@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <label>dollar</label>
+    <input type="number" id="dollar">
+    
+    <button onclick="convert()">convert</button>
+    <h3 id="out">rupees = </h3>
+
+
+    <script>
+    function convert(){
+    let dollar=parseInt(document.getElementById("dollar").value);
+    
+   
+    let rupees = dollar * 85;
+     console.log("rupees")
+     document.getElementById("out").innerHTML="rupees = " + rupees;
+    };
+   </script>
+
+</body>
+</html>

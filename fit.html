@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>  
+    <label>fit</label>
+    <input type="number" id="fit">
+    
+    <button onclick="convert()">convert</button>
+    <h3 id="out"></h3>
+
+
+    <script>
+    function convert(){
+    let fit=parseInt(document.getElementById("fit").value);
+    
+   
+    let inch = fit * 12;
+     console.log("inch")
+     document.getElementById("out").innerHTML=inch 
+    };
+   </script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <body>
+    <h1>total and percentage</h1>
+    <label for="">HTML</label>
+    <input id="ht" type="number">
+    <br><br>
+
+     <label for="">JAVASCRIPT</label>
+    <input id="java" type="number">
+    <br><br>
+
+     <label for="">NODEJS</label>
+    <input id="nod" type="number">
+    <br><br>
+    
+    <label for="">REACT</label>
+    <input id="ret" type="number">
+    <br><br>
+    
+    <label for="">MONGODB</label>
+    <input id="mong" type="number">
+    <br><br>
+    
+
+    <button onclick="subject()">click button</button>
+    <h1 id="out">output</h1>
+    <script>
+        function subject(){
+           let HTML = parseInt(document.getElementById("ht").value);  
+           let JAVASCRIPT = parseInt(document.getElementById("java").value);  
+           let NODEJS = parseInt(document.getElementById("node").value);  
+           let REACT = parseInt(document.getElementById("ret").value); 
+           let  MONGODB= parseInt(document.getElementById("mong").value); 
+            let total = HTML + JAVASCRIPT + NODEJS + REACT + MONGODB 
+            let per = (HTML + JAVASCRIPT + NODEJS + REACT + MONGODB)/5
+             document.getElementById("out").innerHTML=  "total=" + total + "<br> per =" + per + "%";
+        };
+    </script>
+
+</body>
+</body>
+</html>
